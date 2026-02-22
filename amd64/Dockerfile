@@ -7,7 +7,7 @@ LABEL url="https://github.com/eltonk/pihole-doh"
 RUN /bin/bash -c 'cd /tmp; \
 apt-get update; \
 apt-get install wget -y; \
-wget https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64; \
+wget https://github.com/cloudflare/cloudflared/releases/download/2026.1.2/cloudflared-linux-amd64; \
 mv ./cloudflared-linux-amd64 /usr/local/bin/cloudflared; \
 chmod +x /usr/local/bin/cloudflared;'
 
